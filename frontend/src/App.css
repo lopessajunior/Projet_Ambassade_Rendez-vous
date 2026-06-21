@@ -1,0 +1,205 @@
+:root {
+  --navy: #0f4c81;
+  --gold: #d4af37;
+  --dark: #2d3748;
+  --light: #f7fafc;
+  --green: #38a169;
+  --orange: #dd6b20;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: var(--light);
+  color: var(--dark);
+  margin: 0;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--navy);
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-logo a {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.btn-nav {
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+}
+
+.btn-register {
+  background-color: var(--gold);
+  color: var(--dark) !important;
+  font-weight: bold;
+}
+
+.btn-logout {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.user-badge {
+  color: #cbd5e0;
+  font-size: 0.9rem;
+}
+
+/* CARDS & CONTAINERS */
+.card-box {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.max-width-600 {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* FORMS */
+.form-vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-top: 1.5rem;
+}
+
+.form-vertical input,
+.form-vertical select {
+  padding: 0.75rem;
+  border: 1px solid #cbd5e0;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.btn-submit {
+  background-color: var(--navy);
+  color: white;
+  border: none;
+  padding: 0.9rem;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.search-form input {
+  padding: 0.8rem;
+  width: 280px;
+  border: 1px solid #cbd5e0;
+  border-radius: 4px;
+  margin-right: 0.5rem;
+  font-size: 1rem;
+}
+
+.search-form button {
+  padding: 0.8rem 1.5rem;
+  background-color: var(--navy);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* BADGES & TIMELINE */
+.badge {
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  color: white;
+  font-weight: bold;
+  font-size: 0.85rem;
+}
+
+.badge.pendente {
+  background-color: var(--orange);
+}
+
+.badge.confirmado {
+  background-color: var(--navy);
+}
+
+.badge.pronto {
+  background-color: var(--green);
+}
+
+.timeline-bar {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2.5rem;
+  background: #e2e8f0;
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+.step {
+  color: #a0aec0;
+  font-weight: 500;
+}
+
+.step.done {
+  color: var(--navy);
+  font-weight: bold;
+}
+
+/* ERROR & SUCCESS ALERT */
+.error-message {
+  color: #e53e3e;
+  background: #fff5f5;
+  padding: 0.5rem;
+  border-radius: 4px;
+  margin-top: 1rem;
+}
+
+.success-message {
+  color: var(--green);
+  font-weight: bold;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.protocol-container {
+  margin-top: 1.5rem;
+  background-color: #ebf8ff;
+  border-left: 4px solid var(--navy);
+  padding: 1rem;
+}
+
+.protocol-text {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--navy);
+  letter-spacing: 1px;
+}
